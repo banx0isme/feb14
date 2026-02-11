@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приглашение</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300;400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+
+    <div class="mobile-message">
+        <p>Неа, я же говорил только с компьютера :))</p>
+    </div>
+
+    <div class="container">
+        <div id="kitten-container" class="kitten-wrapper">
+            <img src="kitten_placeholder.png" alt="Cute Kitten" id="kitten-img">
+        </div>
+
+        <h1 class="title">Я приглашаю тебя на свидание :3</h1>
+
+        <div class="buttons">
+            <button id="agree-btn" class="btn agree">Я согласна</button>
+            <button id="kill-btn" class="btn kill">Нет (убить котенка)</button>
+        </div>
+    </div>
+
+    <div id="success-screen" class="hidden">
+        <h1>Ура, я так и знал!</h1>
+        <p></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
